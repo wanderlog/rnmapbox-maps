@@ -18,9 +18,13 @@ export {
   type RegionPayload,
   type ScreenPointPayload,
   type DebugOption,
+  type Props as MapViewProps,
 } from './components/MapView';
 export { default as Light } from './components/Light';
-export { default as PointAnnotation } from './components/PointAnnotation';
+export {
+  default as PointAnnotation,
+  type Props as PointAnnotationProps,
+} from './components/PointAnnotation';
 export { default as PointAnnotationManager } from './components/PointAnnotationManager';
 export { default as Annotation } from './components/Annotation';
 export { default as Callout } from './components/Callout';
@@ -30,9 +34,15 @@ export {
   default as UserLocation,
   UserLocationRenderMode,
 } from './components/UserLocation';
-export { default as LocationPuck } from './components/LocationPuck';
+export {
+  default as LocationPuck,
+  type Props as LocationPuckProps,
+} from './components/LocationPuck';
 export { default as VectorSource } from './components/VectorSource';
-export { ShapeSource } from './components/ShapeSource';
+export {
+  ShapeSource,
+  type Props as ShapeSourceProps,
+} from './components/ShapeSource';
 export { default as RasterSource } from './components/RasterSource';
 export { default as RasterArraySource } from './components/RasterArraySource';
 export { default as RasterDemSource } from './components/RasterDemSource';
@@ -41,22 +51,58 @@ export { Viewport } from './components/Viewport';
 export { default as Models } from './components/Models';
 export { default as Images, type ImageEntry } from './components/Images';
 export { default as Image } from './components/Image';
-export { default as FillLayer } from './components/FillLayer';
-export { default as FillExtrusionLayer } from './components/FillExtrusionLayer';
-export { default as HeatmapLayer } from './components/HeatmapLayer';
-export { default as LineLayer } from './components/LineLayer';
-export { default as CircleLayer } from './components/CircleLayer';
-export { default as SkyLayer } from './components/SkyLayer';
-export { default as ModelLayer } from './components/ModelLayer';
+export {
+  default as FillLayer,
+  type Props as FillLayerProps,
+} from './components/FillLayer';
+export {
+  default as FillExtrusionLayer,
+  type Props as FillExtrusionLayerProps,
+} from './components/FillExtrusionLayer';
+export {
+  default as HeatmapLayer,
+  type Props as HeatmapLayerProps,
+} from './components/HeatmapLayer';
+export {
+  default as LineLayer,
+  type Props as LineLayerProps,
+} from './components/LineLayer';
+export {
+  default as CircleLayer,
+  type Props as CircleLayerProps,
+} from './components/CircleLayer';
+export {
+  default as SkyLayer,
+  type Props as SkyLayerProps,
+} from './components/SkyLayer';
+export {
+  default as ModelLayer,
+  type Props as ModelLayerProps,
+} from './components/ModelLayer';
 export {
   SymbolLayer,
   type Props as SymbolLayerProps,
 } from './components/SymbolLayer';
-export { default as RasterLayer } from './components/RasterLayer';
-export { default as RasterParticleLayer } from './components/RasterParticleLayer';
-export { default as HillshadeLayer } from './components/HillshadeLayer';
-export { default as BackgroundLayer } from './components/BackgroundLayer';
-export { default as CustomLocationProvider } from './components/CustomLocationProvider';
+export {
+  default as RasterLayer,
+  type Props as RasterLayerProps,
+} from './components/RasterLayer';
+export {
+  default as RasterParticleLayer,
+  type Props as RasterParticleLayerProps,
+} from './components/RasterParticleLayer';
+export {
+  default as HillshadeLayer,
+  type Props as HillshadeLayerProps,
+} from './components/HillshadeLayer';
+export {
+  default as BackgroundLayer,
+  type Props as BackgroundLayerProps,
+} from './components/BackgroundLayer';
+export {
+  default as CustomLocationProvider,
+  type Props as CustomLocationProviderProps,
+} from './components/CustomLocationProvider';
 export { Terrain } from './components/Terrain';
 export { default as CameraGestureObserver } from './components/CameraGestureObserver';
 export {
@@ -77,7 +123,10 @@ export {
   default as snapshotManager,
   type SnapshotOptions,
 } from './modules/snapshot/snapshotManager';
-export { default as MarkerView } from './components/MarkerView';
+export {
+  default as MarkerView,
+  type Props as MarkerViewProps,
+} from './components/MarkerView';
 export { default as Animated } from './utils/animated/Animated';
 export {
   AnimatedCoordinatesArray,

@@ -7,7 +7,7 @@ import { type Position } from '../types/Position';
 
 const DEFAULT_ANCHOR = { x: 0.5, y: 0.5 };
 
-type Props = ViewProps & {
+export type Props = ViewProps & {
   /**
    * The center point (specified as a map coordinate) of the marker.
    */

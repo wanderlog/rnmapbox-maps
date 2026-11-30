@@ -36,7 +36,7 @@ type FeaturePayload = Feature<
   }
 >;
 
-type Props = BaseProps & {
+export type Props = BaseProps & {
   /**
    * A string that uniquely identifies the annotation
    */
